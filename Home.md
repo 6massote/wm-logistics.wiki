@@ -19,4 +19,4 @@ wm-tests: `dentro de wm-ear digitar: mvn archetype:generate -DgroupId=br.com.wal
 
 Após criar os projetos volte para a pasta wm-ear e execute `mvn clean install`. Executado com sucesso, adicione as dependências de cada projeto (Srping, EJB, JPA, Neo4j) e execute novamente `mvn clean install`.
 
-Se utiliza o eclipse, execute `mvn eclipse:eclipse` e o importe como um projeto normal java.
+Se utiliza o eclipse, execute `mvn eclipse:eclipse -Dwtpversion=2.0` e o importe como um projeto normal java.
