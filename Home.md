@@ -1,5 +1,7 @@
 ### Criação do projeto
 
+obs: os passos a seguir consideram que o Java e o Maven estão instalados.
+
 O projeto utiliza Maven para controle de versão, dependência e gerenciamento de módulos. Sua organização esta dividida em um modulo pai (ear) com vários filhos (web, ejb e tests). A seguir está listada a divisão e os comandos para criação de cada modulo:
 
 - wm-ear
@@ -7,9 +9,9 @@ O projeto utiliza Maven para controle de versão, dependência e gerenciamento d
  - wm-ejb
  - wm-tests
 
-Comandos: 
+**Comandos:** 
 
-wm-ear: `mvn archetype:generate -DgroupId=br.com.wallmart -DartifactId=wm-ear -DarchetypeArtifactId=maven-archetype-quickstart -DinteractiveMode=false`
+wm-ear: `mvn archetype:generate -DgroupId=br.com.wallmart -DartifactId=wm-ear -DarchetypeArtifactId=org.codehaus.mojo.archetypes:pom-root -DinteractiveMode=false`
 
 wm-web: `dentro de wm-ear digitar: mvn archetype:generate -Dbr.com.wallmart -DartifactId=wm-web -DarchetypeArtifactId=maven-archetype-quickstart -DinteractiveMode=false`
 
