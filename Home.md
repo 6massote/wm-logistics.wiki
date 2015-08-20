@@ -4,9 +4,10 @@ obs: os passos a seguir consideram que o Java e o Maven estão instalados.
 
 O projeto utiliza Maven para controle de versão, dependência e gerenciamento de módulos. Sua organização esta dividida em um modulo pai (ear) com vários filhos (web, ejb e tests). A seguir está listada a divisão e os comandos para criação de cada modulo:
 
-- wm-ear
+- wm-logistics
  - wm-web
  - wm-ejb
+ - wm-ear
  - wm-tests
 
 **Comandos:** 
