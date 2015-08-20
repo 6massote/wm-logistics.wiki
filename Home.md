@@ -11,13 +11,15 @@ O projeto utiliza Maven para controle de versão, dependência e gerenciamento d
 
 **Comandos:** 
 
-wm-ear: `mvn archetype:generate -DgroupId=br.com.wallmart -DartifactId=wm-ear -DarchetypeArtifactId=org.codehaus.mojo.archetypes:pom-root -DinteractiveMode=false`
+**wm-logistics:** `mvn archetype:generate -DgroupId=br.com.wallmart -DartifactId=wm-logistics -DinteractiveMode=false -DarchetypeGroupId=org.codehaus.mojo.archetypes -DarchetypeArtifactId=pom-root -DarchetypeVersion=RELEASE`
 
-wm-web: `dentro de wm-ear digitar: mvn archetype:generate -Dbr.com.wallmart -DartifactId=wm-web -DarchetypeArtifactId=maven-archetype-quickstart -DinteractiveMode=false`
+**wm-web:** `dentro de wm-ear digitar: mvn archetype:generate -DgroupId=br.com.wallmart -DartifactId=wm-web -DinteractiveMode=false -DarchetypeGroupId=org.codehaus.mojo.archetypes -DarchetypeArtifactId=webapp-jee6 -DarchetypeVersion=RELEASE`
 
-wm-ejb: `dentro de wm-ear digitar: mvn archetype:generate -DgroupId=br.com.wallmart -DartifactId=wm-ejb -DarchetypeArtifactId=maven-archetype-quickstart -DinteractiveMode=false`
+**wm-ejb:** `dentro de wm-ear digitar: mvn archetype:generate -DgroupId=br.com.wallmart -DartifactId=wm-ejb -DinteractiveMode=false -DarchetypeGroupId=org.codehaus.mojo.archetypes -DarchetypeArtifactId=ejb-jee6 -DarchetypeVersion=RELEASE`
 
-wm-tests: `dentro de wm-ear digitar: mvn archetype:generate -DgroupId=br.com.wallmart -DartifactId=wm-tests -DarchetypeArtifactId=maven-archetype-quickstart -DinteractiveMode=false`
+**wm-ear:** `dentro de wm-ear digitar: mvn archetype:generate -DgroupId=br.com.wallmart -DartifactId=wm-ear -DinteractiveMode=false -DarchetypeGroupId=org.codehaus.mojo.archetypes -DarchetypeArtifactId=ear-jee6 -DarchetypeVersion=RELEASE`
+
+**wm-tests:** `dentro de wm-ear digitar: mvn archetype:generate -DgroupId=br.com.wallmart -DartifactId=wm-tests -DinteractiveMode=false -DarchetypeGroupId=org.apache.maven.archetypes -DarchetypeArtifactId=maven-archetype-quickstart -DarchetypeVersion=RELEASE`
 
 Após criar os projetos volte para a pasta wm-ear e execute `mvn clean install`. Executado com sucesso, adicione as dependências de cada projeto (Srping, EJB, JPA, Neo4j) e execute novamente `mvn clean install`.
 
