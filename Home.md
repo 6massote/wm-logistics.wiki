@@ -13,11 +13,11 @@ O projeto utiliza Maven para controle de versão, dependência e gerenciamento d
 
 **wm-logistics:** `mvn archetype:generate -DgroupId=br.com.wallmart -DartifactId=wm-logistics -DinteractiveMode=false -DarchetypeGroupId=org.codehaus.mojo.archetypes -DarchetypeArtifactId=pom-root -DarchetypeVersion=RELEASE`
 
-**wm-web:** `dentro de wm-logistics digitar: mvn archetype:generate -DgroupId=br.com.wallmart -DartifactId=wm-web -DinteractiveMode=false -DarchetypeGroupId=org.codehaus.mojo.archetypes -DarchetypeArtifactId=webapp-jee6 -DarchetypeVersion=RELEASE`
+**wm-web:** `dentro de wm-logistics digitar: mvn archetype:generate -DgroupId=br.com.wallmart -DartifactId=wm-web -DinteractiveMode=false -DarchetypeGroupId=org.codehaus.mojo.archetypes -DarchetypeArtifactId=webapp-javaee6 -DarchetypeVersion=RELEASE`
 
-**wm-ejb:** `dentro de wm-logistics digitar: mvn archetype:generate -DgroupId=br.com.wallmart -DartifactId=wm-ejb -DinteractiveMode=false -DarchetypeGroupId=org.codehaus.mojo.archetypes -DarchetypeArtifactId=ejb-jee6 -DarchetypeVersion=RELEASE`
+**wm-ejb:** `dentro de wm-logistics digitar: mvn archetype:generate -DgroupId=br.com.wallmart -DartifactId=wm-ejb -DinteractiveMode=false -DarchetypeGroupId=org.codehaus.mojo.archetypes -DarchetypeArtifactId=ejb-javaee6 -DarchetypeVersion=RELEASE`
 
-**wm-ear:** `dentro de wm-logistics digitar: mvn archetype:generate -DgroupId=br.com.wallmart -DartifactId=wm-ear -DinteractiveMode=false -DarchetypeGroupId=org.codehaus.mojo.archetypes -DarchetypeArtifactId=ear-jee6 -DarchetypeVersion=RELEASE`
+**wm-ear:** `dentro de wm-logistics digitar: mvn archetype:generate -DgroupId=br.com.wallmart -DartifactId=wm-ear -DinteractiveMode=false -DarchetypeGroupId=org.codehaus.mojo.archetypes -DarchetypeArtifactId=ear-javaee6 -DarchetypeVersion=RELEASE`
 
 **wm-tests:** `dentro de wm-logistics digitar: mvn archetype:generate -DgroupId=br.com.wallmart -DartifactId=wm-tests -DinteractiveMode=false -DarchetypeGroupId=org.apache.maven.archetypes -DarchetypeArtifactId=maven-archetype-quickstart -DarchetypeVersion=RELEASE`
 
