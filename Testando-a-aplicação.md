@@ -61,3 +61,18 @@ Os endpoints, para os WebServices sugeridos, estão expostos nas seguintes URLs:
 "price": "2.5"
 }
 `
+
+**WebService para reset do banco Neo4j**
+> **URL:** http://localhost:8080/wm-logistics/core/database/reset/neo4j
+
+> **Request Format**: JSON
+
+> **Request Method**: POST
+
+> **JSON Pattern para POST:**
+`{}`
+
+> **JSON Pattern para response:**
+`
+{"messages":["Neo4j Database reseted..."],"ok":true}
+`
