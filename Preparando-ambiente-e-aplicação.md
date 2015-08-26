@@ -1,4 +1,4 @@
-Este projeto possui algumas dependências para a execução da aplicação. Como servidor de aplicação foi utilizado o JBoss Wildfly e para Banco de Dados foi utilizado o Neo4j.
+Este projeto possui algumas dependências para a execução da aplicação. Como servidor de aplicação foi utilizado o JBoss Wildfly e para Banco de Dados foi utilizado o banco de dados NoSQL (Graph NoSQL) Neo4j.
 
 Para execução, devemos fazer o deploy da aplicação no JBoss e estar com o Neo4j em execução. As urls e configs para cada dependências estão a seguir:
 
