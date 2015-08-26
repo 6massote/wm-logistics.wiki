@@ -10,7 +10,7 @@ Não existe um processo burocrático para execução. Apenas faça o deploy da a
 
 O Neo4j precisa estar sendo executado na URL `http://localhost:7474/browser/`, com o usuário `neo4j` e senha `neo4j`. 
 
-A execução dos testes de integração, aceitação e unitários também necessitam que ambas as dependências estejam sendo executadas. Poderia serem feitas algumas melhorias quanto a execução dos testes, tais como: utilização de um servidor (Jetty) e a execução do Neo4j standalone apenas no ambiente de teste.
+A execução dos testes de integração, aceitação e unitários também necessitam que ambas as dependências estejam sendo executadas. Poderiam ser feitas algumas melhorias quanto a execução dos testes, tais como: utilização de um servidor (Jetty) e a execução do Neo4j standalone apenas no ambiente de teste.
 
 O mvn clean install já executará todos os testes.
 
