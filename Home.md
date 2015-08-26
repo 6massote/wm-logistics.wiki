@@ -6,9 +6,6 @@ O projeto utiliza Maven para controle de versão, dependência e gerenciamento d
 
 - wm-logistics
  - wm-web
- - wm-ejb
- - wm-ear
- - wm-tests
 
 **Comandos:** 
 
@@ -16,12 +13,6 @@ O projeto utiliza Maven para controle de versão, dependência e gerenciamento d
 
 **wm-web:** `dentro de wm-logistics digitar: mvn archetype:generate -DgroupId=br.com.walmart -DartifactId=wm-web -DinteractiveMode=false -DarchetypeArtifactId=maven-archetype-webapp -DarchetypeVersion=RELEASE`
 
-**wm-ejb:** `dentro de wm-logistics digitar: mvn archetype:generate -DgroupId=br.com.walmart -DartifactId=wm-ejb -DinteractiveMode=false -DarchetypeGroupId=org.codehaus.mojo.archetypes -DarchetypeArtifactId=ejb-javaee6 -DarchetypeVersion=RELEASE`
-
-**wm-ear:** `dentro de wm-logistics digitar: mvn archetype:generate -DgroupId=br.com.walmart -DartifactId=wm-ear -DinteractiveMode=false -DarchetypeGroupId=org.codehaus.mojo.archetypes -DarchetypeArtifactId=ear-javaee6 -DarchetypeVersion=RELEASE`
-
-**wm-tests:** `dentro de wm-logistics digitar: mvn archetype:generate -DgroupId=br.com.walmart -DartifactId=wm-tests -DinteractiveMode=false -DarchetypeGroupId=org.apache.maven.archetypes -DarchetypeArtifactId=maven-archetype-quickstart -DarchetypeVersion=RELEASE`
-
 Após criar os projetos volte para a pasta wm-ear e execute `mvn clean install`. Executado com sucesso, adicione as dependências de cada projeto (Spring, EJB, JPA, Neo4j) e execute novamente `mvn clean install`.
 
-Se utiliza o eclipse, execute `mvn eclipse:eclipse -Dwtpversion=2.0` e o importe como um projeto normal java.
+Se utiliza o eclipse, execute `mvn eclipse:eclipse` e o importe como um projeto normal java.
