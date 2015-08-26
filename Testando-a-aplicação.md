@@ -21,3 +21,42 @@ Os endpoints, para os WebServices sugeridos, estão expostos nas seguintes URLs:
   ]
 }
 `
+> **JSON Pattern para response:**
+`
+{
+"map": "SP",
+"from": "A",
+"to": "D",
+"autonomy": "10",
+"price": "2.5"
+}
+`
+
+**WebService para cálculo de logística**
+> **URL:** http://localhost:8080/wm-logistics/freights
+
+> **Request Format**: JSON
+
+> **Request Method**: POST
+
+> **JSON Pattern para request POST:**
+`
+{
+"map": "SP",
+"from": "A",
+"to": "D",
+"autonomy": "10",
+"price": "2.5"
+}
+`
+
+> **JSON Pattern para response:**
+`
+{
+"map": "SP",
+"from": "A",
+"to": "D",
+"autonomy": "10",
+"price": "2.5"
+}
+`
