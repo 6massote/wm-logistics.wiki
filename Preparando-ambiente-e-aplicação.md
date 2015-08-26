@@ -12,18 +12,16 @@ O Neo4j precisa estar sendo executado na URL `http://localhost:7474/browser/`, c
 
 A execução dos testes de integração, aceitação e unitários também necessitam que ambas as dependências estejam sendo executadas. Poderiam ser feitas algumas melhorias quanto a execução dos testes, tais como: utilização de um servidor (Jetty) e a execução do Neo4j standalone apenas no ambiente de teste.
 
-O mvn clean install já executará todos os testes.
-
 **Comandos passo a passo para build, teste e execução da aplicação**
 
-> Start do Jboss via linha de comando ou IDE
+> **Start do Jboss via linha de comando ou IDE:** JBOSS_HOME/bin/standalone.sh 
 
-> Start do Neo4j via linha de comando
+> **Start do Neo4j via linha de comando:** NEO4J_HOME/bin/neo4j start
 
-> Build do projeto sem testes: mvn clean install -DskipTests
+> **Build do projeto sem testes:** mvn clean install -DskipTests
 
-> Deploy do projeto: mvn wildfly:deploy
+> **Deploy do projeto:** mvn wildfly:deploy
 
-> Build do projeto executando testes: mvn clean install
+> **Build do projeto executando testes:** mvn clean install
 
 Se tudo estiver ok, passamos para o passo de Teste de Aplicação utilizando os WebServices.
