@@ -17,9 +17,13 @@ O mvn clean install já executará todos os testes.
 **Comandos passo a passo para build, teste e execução da aplicação**
 
 > Start do Jboss via linha de comando ou IDE
+
 > Start do Neo4j via linha de comando
+
 > Build do projeto sem testes: mvn clean install -DskipTests
+
 > Deploy do projeto: mvn wildfly:deploy
+
 > Build do projeto executando testes: mvn clean install
 
 Se tudo estiver ok, passamos para o passo de Teste de Aplicação utilizando os WebServices.
