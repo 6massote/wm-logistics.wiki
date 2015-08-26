@@ -21,6 +21,7 @@ Os endpoints, para os WebServices sugeridos, estão expostos nas seguintes URLs:
   ]
 }
 `
+
 > **JSON Pattern para response:**
 `
 {
