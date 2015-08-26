@@ -24,13 +24,7 @@ Os endpoints, para os WebServices sugeridos, estão expostos nas seguintes URLs:
 
 > **JSON Pattern para response:**
 `
-{
-"map": "SP",
-"from": "A",
-"to": "D",
-"autonomy": "10",
-"price": "2.5"
-}
+{"messages":["Maps populated in Graph..."],"ok":true}
 `
 
 **WebService para cálculo de logística**
@@ -53,13 +47,7 @@ Os endpoints, para os WebServices sugeridos, estão expostos nas seguintes URLs:
 
 > **JSON Pattern para response:**
 `
-{
-"map": "SP",
-"from": "A",
-"to": "D",
-"autonomy": "10",
-"price": "2.5"
-}
+{"models":[{"amount":6.25,"valid":true}],"messages":["Freight calc success..."],"ok":true}
 `
 
 **WebService para reset do banco Neo4j**
